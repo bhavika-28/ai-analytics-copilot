@@ -62,3 +62,4 @@ python -m unittest discover -s tests -v
 Multi-table joins with a schema graph · saving favourite questions · deploying free on Streamlit Community Cloud · a Databricks / Spark SQL backend.
 
 **Tech:** Python · SQL (SQLite) · pandas · OpenAI API (or Gemini) · Streamlit · Plotly · unittest
+<img width="3806" height="1809" alt="image" src="https://github.com/user-attachments/assets/50ad0d53-7157-41ef-bfa3-8c576ca7ff58" />
