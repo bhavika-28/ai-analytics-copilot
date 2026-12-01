@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+benchmark/results.csv
+.env
+git config --global user.name "Bhavika Yadav"
